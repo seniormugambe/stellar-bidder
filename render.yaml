@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: no-loss-auction-frontend
+    runtime: static
+    rootDir: frontend
+    buildCommand: npm install && npm run build
+    staticPublishPath: dist
+    pullRequestPreviewsEnabled: true
+    envVars:
+      - key: VITE_CONTRACT_ID
+        value: CDYTXAVPCBP3UNVIECUNRMT7MGE2VQZQDSIBS2R5LF7TCFMJ7QPFUQJN
